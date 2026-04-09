@@ -38,7 +38,7 @@
   },
   "devDependencies": {
     "@playwright/test": "*",
-    "playwright": "*",
+    "playwright": "^1.55.1",
     "serve": "*",
     "shared": "*"
   }
